@@ -1,0 +1,635 @@
+{
+  "source": "harness",
+  "tokens": {
+    "type": [
+      {
+        "lineHeight": "22px",
+        "id": "body-lg",
+        "name": "Body LG",
+        "family": "Instrument Sans",
+        "size": "15px",
+        "weight": 400,
+        "letterSpacing": "0px"
+      },
+      {
+        "letterSpacing": "0px",
+        "lineHeight": "20px",
+        "id": "body-md",
+        "family": "Instrument Sans",
+        "weight": 400,
+        "name": "Body MD",
+        "size": "13px"
+      },
+      {
+        "family": "Instrument Sans",
+        "letterSpacing": "0.1px",
+        "weight": 400,
+        "lineHeight": "18px",
+        "name": "Body SM",
+        "size": "12px",
+        "id": "body-sm"
+      },
+      {
+        "letterSpacing": "-0.5px",
+        "lineHeight": "44px",
+        "name": "Display LG",
+        "size": "36px",
+        "weight": 800,
+        "id": "display-lg",
+        "family": "Mulish"
+      },
+      {
+        "id": "headline-lg",
+        "letterSpacing": "-0.25px",
+        "family": "Mulish",
+        "weight": 700,
+        "name": "Headline LG",
+        "size": "26px",
+        "lineHeight": "34px"
+      },
+      {
+        "letterSpacing": "-0.15px",
+        "weight": 700,
+        "lineHeight": "28px",
+        "name": "Headline MD",
+        "size": "20px",
+        "id": "headline-md",
+        "family": "Mulish"
+      },
+      {
+        "weight": 700,
+        "id": "headline-sm",
+        "lineHeight": "24px",
+        "letterSpacing": "0px",
+        "family": "Mulish",
+        "name": "Headline SM",
+        "size": "16px"
+      },
+      {
+        "family": "Instrument Sans",
+        "id": "label-lg",
+        "lineHeight": "20px",
+        "letterSpacing": "0.1px",
+        "name": "Label LG",
+        "size": "14px",
+        "weight": 600
+      },
+      {
+        "id": "label-md",
+        "lineHeight": "16px",
+        "family": "Instrument Sans",
+        "letterSpacing": "0.2px",
+        "weight": 600,
+        "name": "Label MD",
+        "size": "12px"
+      },
+      {
+        "id": "label-sm",
+        "lineHeight": "14px",
+        "family": "Instrument Sans",
+        "name": "Label SM",
+        "size": "11px",
+        "weight": 600,
+        "letterSpacing": "0.3px"
+      },
+      {
+        "family": "Spline Sans Mono",
+        "id": "mono-sm",
+        "lineHeight": "16px",
+        "name": "Mono SM",
+        "size": "12px",
+        "weight": 500,
+        "letterSpacing": "0px"
+      },
+      {
+        "family": "Instrument Sans",
+        "id": "title-lg",
+        "lineHeight": "26px",
+        "letterSpacing": "0px",
+        "name": "Title LG",
+        "size": "18px",
+        "weight": 600
+      },
+      {
+        "weight": 600,
+        "id": "title-md",
+        "letterSpacing": "0px",
+        "lineHeight": "22px",
+        "family": "Instrument Sans",
+        "name": "Title MD",
+        "size": "15px"
+      },
+      {
+        "family": "Instrument Sans",
+        "lineHeight": "18px",
+        "letterSpacing": "0.1px",
+        "weight": 600,
+        "name": "Title SM",
+        "size": "13px",
+        "id": "title-sm"
+      }
+    ],
+    "radius": [
+      {
+        "id": "DEFAULT",
+        "name": "DEFAULT",
+        "value": "10px"
+      },
+      {
+        "name": "full",
+        "value": "9999px",
+        "id": "full"
+      },
+      {
+        "value": "20px",
+        "name": "lg",
+        "id": "lg"
+      },
+      {
+        "name": "md",
+        "value": "14px",
+        "id": "md"
+      },
+      {
+        "id": "sm",
+        "name": "sm",
+        "value": "6px"
+      },
+      {
+        "value": "28px",
+        "id": "xl",
+        "name": "xl"
+      }
+    ],
+    "spacing": [
+      {
+        "name": "gutter-lg",
+        "id": "gutter-lg",
+        "value": "24px"
+      },
+      {
+        "id": "gutter-md",
+        "value": "16px",
+        "name": "gutter-md"
+      },
+      {
+        "id": "gutter-sm",
+        "name": "gutter-sm",
+        "value": "8px"
+      },
+      {
+        "id": "gutter-xl",
+        "name": "gutter-xl",
+        "value": "32px"
+      },
+      {
+        "value": "4px",
+        "name": "gutter-xs",
+        "id": "gutter-xs"
+      },
+      {
+        "name": "page-margin",
+        "value": "24px",
+        "id": "page-margin"
+      },
+      {
+        "value": "48px",
+        "name": "section",
+        "id": "section"
+      }
+    ],
+    "colors": [
+      {
+        "tones": [
+          "#F5F6FA",
+          "#14121C"
+        ],
+        "foreground": "#E6E0EE",
+        "id": "background",
+        "value": "#14121C",
+        "name": "Background",
+        "role": "background"
+      },
+      {
+        "foreground": "#690005",
+        "role": "error",
+        "tones": [
+          "#BA1A1A",
+          "#FFB4AB"
+        ],
+        "value": "#FFB4AB",
+        "id": "error",
+        "name": "Error"
+      },
+      {
+        "foreground": "#FFDAD6",
+        "role": "error-container",
+        "name": "Error Container",
+        "tones": [
+          "#FFDAD6",
+          "#93000A"
+        ],
+        "id": "error-container",
+        "value": "#93000A"
+      },
+      {
+        "role": "inverse-primary",
+        "id": "inverse-primary",
+        "name": "Inverse Primary",
+        "tones": [
+          "#CCBEFF",
+          "#6536E7"
+        ],
+        "value": "#6536E7"
+      },
+      {
+        "foreground": "#322F39",
+        "name": "Inverse Surface",
+        "tones": [
+          "#322F39",
+          "#E6E0EE"
+        ],
+        "value": "#E6E0EE",
+        "id": "inverse-surface",
+        "role": "inverse-surface"
+      },
+      {
+        "role": "outline",
+        "name": "Outline",
+        "id": "outline",
+        "tones": [
+          "#7A7487",
+          "#948EA1"
+        ],
+        "value": "#948EA1"
+      },
+      {
+        "role": "outline-variant",
+        "name": "Outline Variant",
+        "tones": [
+          "#CAC3D8",
+          "#494455"
+        ],
+        "value": "#494455",
+        "id": "outline-variant"
+      },
+      {
+        "id": "primary",
+        "role": "primary",
+        "foreground": "#350097",
+        "name": "Primary",
+        "tones": [
+          "#4600C0",
+          "#CCBEFF"
+        ],
+        "value": "#CCBEFF"
+      },
+      {
+        "role": "primary-container",
+        "id": "primary-container",
+        "value": "#5E2CE0",
+        "foreground": "#FFFFFF",
+        "name": "Primary Container"
+      },
+      {
+        "id": "scrim",
+        "role": "scrim",
+        "value": "#000000",
+        "name": "Scrim"
+      },
+      {
+        "tones": [
+          "#6352A0",
+          "#CCBEFF"
+        ],
+        "value": "#CCBEFF",
+        "name": "Secondary",
+        "foreground": "#34226F",
+        "id": "secondary",
+        "role": "secondary"
+      },
+      {
+        "id": "secondary-container",
+        "name": "Secondary Container",
+        "foreground": "#E7DEFF",
+        "tones": [
+          "#E7DEFF",
+          "#4B3A87"
+        ],
+        "role": "secondary-container",
+        "value": "#4B3A87"
+      },
+      {
+        "tones": [
+          "#1D0E5D",
+          "#000000"
+        ],
+        "name": "Shadow",
+        "value": "#000000",
+        "role": "shadow",
+        "id": "shadow"
+      },
+      {
+        "role": "surface",
+        "tones": [
+          "#F5F6FA",
+          "#14121C"
+        ],
+        "value": "#14121C",
+        "id": "surface",
+        "foreground": "#E6E0EE",
+        "name": "Surface"
+      },
+      {
+        "tones": [
+          "#FFFFFF",
+          "#3A3842"
+        ],
+        "value": "#3A3842",
+        "id": "surface-bright",
+        "name": "Surface Bright",
+        "role": "surface-bright"
+      },
+      {
+        "tones": [
+          "#F0EFF8",
+          "#211E28"
+        ],
+        "name": "Surface Container",
+        "value": "#211E28",
+        "id": "surface-container",
+        "role": "surface-container"
+      },
+      {
+        "tones": [
+          "#E8E6F4",
+          "#2B2833"
+        ],
+        "value": "#2B2833",
+        "name": "Surface Container High",
+        "id": "surface-container-high",
+        "role": "surface-container-high"
+      },
+      {
+        "tones": [
+          "#DFDCEE",
+          "#36333E"
+        ],
+        "value": "#36333E",
+        "name": "Surface Container Highest",
+        "id": "surface-container-highest",
+        "role": "surface-container-highest"
+      },
+      {
+        "role": "surface-container-low",
+        "name": "Surface Container Low",
+        "id": "surface-container-low",
+        "tones": [
+          "#F8F7FC",
+          "#1C1A24"
+        ],
+        "value": "#1C1A24"
+      },
+      {
+        "tones": [
+          "#FFFFFF",
+          "#0F0D16"
+        ],
+        "id": "surface-container-lowest",
+        "value": "#0F0D16",
+        "role": "surface-container-lowest",
+        "name": "Surface Container Lowest"
+      },
+      {
+        "id": "surface-dim",
+        "tones": [
+          "#E4E2F0",
+          "#14121C"
+        ],
+        "value": "#14121C",
+        "role": "surface-dim",
+        "name": "Surface Dim"
+      },
+      {
+        "foreground": "#CAC3D8",
+        "id": "surface-variant",
+        "name": "Surface Variant",
+        "tones": [
+          "#E6DFF5",
+          "#494455"
+        ],
+        "role": "surface-variant",
+        "value": "#494455"
+      },
+      {
+        "name": "Tertiary",
+        "role": "tertiary",
+        "id": "tertiary",
+        "tones": [
+          "#9A3412",
+          "#FFB695"
+        ],
+        "value": "#FFB695",
+        "foreground": "#571F00"
+      },
+      {
+        "tones": [
+          "#FFEDE6",
+          "#963A00"
+        ],
+        "foreground": "#FFEDE6",
+        "name": "Tertiary Container",
+        "value": "#963A00",
+        "id": "tertiary-container",
+        "role": "tertiary-container"
+      },
+      {
+        "role": "accent-orange",
+        "id": "accent-orange",
+        "value": "#EA580C",
+        "name": "Accent Orange"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "role": "rail",
+        "id": "rail",
+        "name": "Rail",
+        "value": "#1D0E5D"
+      },
+      {
+        "name": "Rail Active",
+        "id": "rail-active",
+        "role": "rail-active",
+        "value": "#5E2CE0"
+      },
+      {
+        "name": "Success",
+        "value": "#15803D",
+        "foreground": "#FFFFFF",
+        "id": "success",
+        "role": "success"
+      },
+      {
+        "foreground": "#B45309",
+        "role": "tag-amber",
+        "id": "tag-amber",
+        "value": "#FFF3E6",
+        "name": "Tag Amber"
+      },
+      {
+        "foreground": "#1D4ED8",
+        "id": "tag-blue",
+        "name": "Tag Blue",
+        "role": "tag-blue",
+        "value": "#EBF3FE"
+      },
+      {
+        "foreground": "#047857",
+        "id": "tag-emerald",
+        "value": "#ECFDF5",
+        "name": "Tag Emerald",
+        "role": "tag-emerald"
+      },
+      {
+        "name": "Tag Rose",
+        "foreground": "#BE185D",
+        "id": "tag-rose",
+        "value": "#FCEBF6",
+        "role": "tag-rose"
+      },
+      {
+        "name": "Tag Violet",
+        "role": "tag-violet",
+        "value": "#F1ECFE",
+        "foreground": "#5B21B6",
+        "id": "tag-violet"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "value": "#B45309",
+        "role": "warning",
+        "name": "Warning",
+        "id": "warning"
+      }
+    ],
+    "surface": {
+      "light": {
+        "surface": "#F0EFF8",
+        "onSurface": "#494455",
+        "foreground": "#1C1A24",
+        "outline": "#CAC3D8",
+        "background": "#F5F6FA"
+      },
+      "dark": {
+        "onSurface": "#CAC3D8",
+        "foreground": "#E6E0EE",
+        "outline": "#494455",
+        "surface": "#211E28",
+        "background": "#14121C"
+      }
+    }
+  },
+  "designMd": "---\nname: \"EduFlow IT Design System\"\ndescription: \"Hệ thống thiết kế SaaS hiện đại dành cho nền tảng quản lý ý tưởng chương trình đào tạo CNTT cho Cá nhân và Doanh nghiệp, lấy cảm hứng từ bố cục Kanban tinh gọn với thanh điều hướng chàm đậm.\"\n---\n\n## Overview\n\nEduFlow IT là nền tảng quản lý vòng đời ý tưởng chương trình đào tạo Công nghệ Thông tin, phục vụ đồng thời hai phân khúc: **Cá nhân (B2C)** và **Doanh nghiệp (B2B)** với luồng phê duyệt chuyên biệt cho các gói đào tạo doanh nghiệp.\n\nPhong cách thiết kế theo hướng **Corporate / Modern SaaS**:\n- **Nhân cách thương hiệu:** Tin cậy, mạch lạc, có cấu trúc rõ ràng nhưng vẫn trẻ trung và giàu năng lượng sáng tạo.\n- **Cảm xúc mang lại:** Sự tập trung và kiểm soát tiến độ tức thì thông qua cấu trúc cột Kanban, các thẻ nội dung thoáng đãng, thanh tiến độ trực quan và bảng tổng hợp chỉ số bên phải.\n- **Ngôn ngữ thị giác:** Thanh điều hướng dọc màu chàm đậm (`rail`) tạo điểm tựa vững chắc bên trái, đối lập với không gian làm việc nền trắng xám dịu (`surface`) và các thẻ trắng tinh khiết (`surface-container-lowest`).\n\n## Colors\n\nBảng màu sử dụng sắc tím điện tử (`primary`) làm điểm nhấn hành động chính, kết hợp với thanh điều hướng chàm đậm (`rail`) và các nhãn phân loại màu pastel dịu mắt để phân biệt nhanh lĩnh vực đào tạo (AI/Data, Cloud/DevOps, Web/Mobile, Bảo mật, Doanh nghiệp).\n\n- **Primary & Rail:** Tím đậm chuẩn WCAG AA cho nút CTA, vòng tròn tiến độ và thanh trạng thái; Chàm đậm cho thanh điều hướng trái.\n- **Category Tags:** Các cặp màu nền pastel và chữ đậm tương phản cao (>= 4.5:1) giúp nhận diện chủ đề khóa học ngay lập tức mà không gây rối mắt.\n- **Status & Enterprise:** Màu cam ấm (`tertiary`) dành riêng cho các điểm nhấn khối Doanh nghiệp và trạng thái chờ duyệt.\n\n```yaml\ncolors:\n  rail: \"#1D0E5D\"\n  on-rail: \"#FFFFFF\"\n  rail-active: \"#5E2CE0\"\n  accent-orange: \"#EA580C\"\n  tag-blue: \"#EBF3FE\"\n  on-tag-blue: \"#1D4ED8\"\n  tag-amber: \"#FFF3E6\"\n  on-tag-amber: \"#B45309\"\n  tag-violet: \"#F1ECFE\"\n  on-tag-violet: \"#5B21B6\"\n  tag-rose: \"#FCEBF6\"\n  on-tag-rose: \"#BE185D\"\n  tag-emerald: \"#ECFDF5\"\n  on-tag-emerald: \"#047857\"\n  success: \"#15803D\"\n  on-success: \"#FFFFFF\"\n  warning: \"#B45309\"\n  on-warning: \"#FFFFFF\"\n  light:\n    primary: \"#4600C0\"\n    on-primary: \"#FFFFFF\"\n    primary-container: \"#5E2CE0\"\n    on-primary-container: \"#FFFFFF\"\n    secondary: \"#6352A0\"\n    on-secondary: \"#FFFFFF\"\n    secondary-container: \"#E7DEFF\"\n    on-secondary-container: \"#34226F\"\n    tertiary: \"#9A3412\"\n    on-tertiary: \"#FFFFFF\"\n    tertiary-container: \"#FFEDE6\"\n    on-tertiary-container: \"#7C2E00\"\n    error: \"#BA1A1A\"\n    on-error: \"#FFFFFF\"\n    error-container: \"#FFDAD6\"\n    on-error-container: \"#93000A\"\n    background: \"#F5F6FA\"\n    on-background: \"#1C1A24\"\n    surface: \"#F5F6FA\"\n    surface-dim: \"#E4E2F0\"\n    surface-bright: \"#FFFFFF\"\n    surface-container-lowest: \"#FFFFFF\"\n    surface-container-low: \"#F8F7FC\"\n    surface-container: \"#F0EFF8\"\n    surface-container-high: \"#E8E6F4\"\n    surface-container-highest: \"#DFDCEE\"\n    on-surface: \"#1C1A24\"\n    surface-variant: \"#E6DFF5\"\n    on-surface-variant: \"#494455\"\n    outline: \"#7A7487\"\n    outline-variant: \"#CAC3D8\"\n    inverse-surface: \"#322F39\"\n    inverse-on-surface: \"#F5EEFD\"\n    inverse-primary: \"#CCBEFF\"\n    shadow: \"#1D0E5D\"\n    scrim: \"#000000\"\n  dark:\n    primary: \"#CCBEFF\"\n    on-primary: \"#350097\"\n    primary-container: \"#5E2CE0\"\n    on-primary-container: \"#FFFFFF\"\n    secondary: \"#CCBEFF\"\n    on-secondary: \"#34226F\"\n    secondary-container: \"#4B3A87\"\n    on-secondary-container: \"#E7DEFF\"\n    tertiary: \"#FFB695\"\n    on-tertiary: \"#571F00\"\n    tertiary-container: \"#963A00\"\n    on-tertiary-container: \"#FFEDE6\"\n    error: \"#FFB4AB\"\n    on-error: \"#690005\"\n    error-container: \"#93000A\"\n    on-error-container: \"#FFDAD6\"\n    background: \"#14121C\"\n    on-background: \"#E6E0EE\"\n    surface: \"#14121C\"\n    surface-dim: \"#14121C\"\n    surface-bright: \"#3A3842\"\n    surface-container-lowest: \"#0F0D16\"\n    surface-container-low: \"#1C1A24\"\n    surface-container: \"#211E28\"\n    surface-container-high: \"#2B2833\"\n    surface-container-highest: \"#36333E\"\n    on-surface: \"#E6E0EE\"\n    surface-variant: \"#494455\"\n    on-surface-variant: \"#CAC3D8\"\n    outline: \"#948EA1\"\n    outline-variant: \"#494455\"\n    inverse-surface: \"#E6E0EE\"\n    inverse-on-surface: \"#322F39\"\n    inverse-primary: \"#6536E7\"\n    shadow: \"#000000\"\n    scrim: \"#000000\"\n```\n\n## Typography\n\nHệ thống sử dụng bộ 3 font Google Fonts hỗ trợ đầy đủ dấu tiếng Việt và tối ưu cho giao diện quản trị dữ liệu:\n- **Headline (`Mulish`):** Hình khối hiện đại, cân đối, tạo điểm nhấn rõ ràng cho tiêu đề trang, tiêu đề cột Kanban và các chỉ số lớn.\n- **Body (`Instrument Sans`):** Neo-grotesque sắc nét, dễ đọc ở kích thước nhỏ trên thẻ ý tưởng, mô tả khóa học và bảng đánh giá.\n- **Mono (`Spline Sans Mono`):** Dùng cho mã ý tưởng (`IDEA-204`), thời lượng đào tạo và các chỉ số kỹ thuật.\n\nMọi số liệu phần trăm, số lượng ý tưởng, ngày tháng đều áp dụng `tabular-nums` để thẳng hàng tuyệt đối.\n\n```yaml\ntypography:\n  display-lg:\n    fontFamily: \"Mulish\"\n    fontSize: 36px\n    fontWeight: 800\n    lineHeight: 44px\n    letterSpacing: -0.5px\n  display-lg-mobile:\n    fontFamily: \"Mulish\"\n    fontSize: 28px\n    fontWeight: 800\n    lineHeight: 36px\n    letterSpacing: -0.25px\n  headline-lg:\n    fontFamily: \"Mulish\"\n    fontSize: 26px\n    fontWeight: 700\n    lineHeight: 34px\n    letterSpacing: -0.25px\n  headline-md:\n    fontFamily: \"Mulish\"\n    fontSize: 20px\n    fontWeight: 700\n    lineHeight: 28px\n    letterSpacing: -0.15px\n  headline-sm:\n    fontFamily: \"Mulish\"\n    fontSize: 16px\n    fontWeight: 700\n    lineHeight: 24px\n    letterSpacing: 0px\n  title-lg:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 18px\n    fontWeight: 600\n    lineHeight: 26px\n    letterSpacing: 0px\n  title-md:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 15px\n    fontWeight: 600\n    lineHeight: 22px\n    letterSpacing: 0px\n  title-sm:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 13px\n    fontWeight: 600\n    lineHeight: 18px\n    letterSpacing: 0.1px\n  body-lg:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 15px\n    fontWeight: 400\n    lineHeight: 22px\n    letterSpacing: 0px\n  body-md:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 13px\n    fontWeight: 400\n    lineHeight: 20px\n    letterSpacing: 0px\n  body-sm:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 12px\n    fontWeight: 400\n    lineHeight: 18px\n    letterSpacing: 0.1px\n  label-lg:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 14px\n    fontWeight: 600\n    lineHeight: 20px\n    letterSpacing: 0.1px\n  label-md:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 12px\n    fontWeight: 600\n    lineHeight: 16px\n    letterSpacing: 0.2px\n  label-sm:\n    fontFamily: \"Instrument Sans\"\n    fontSize: 11px\n    fontWeight: 600\n    lineHeight: 14px\n    letterSpacing: 0.3px\n  mono-sm:\n    fontFamily: \"Spline Sans Mono\"\n    fontSize: 12px\n    fontWeight: 500\n    lineHeight: 16px\n    letterSpacing: 0px\n```\n\n## Layout & Spacing\n\nBố cục Desktop (1280px+) tuân theo cấu trúc 3 vùng cố định đặc trưng:\n1. **Thanh điều hướng trái (`rail`):** Cố định chiều rộng `72px`, bo góc ngoài bên trái, chứa logo và các icon điều hướng chính.\n2. **Vùng làm việc trung tâm:** Thanh tìm kiếm & tài khoản ở trên (`64px`), bên dưới là bảng làm việc chính (Kanban 3 cột, chi tiết ý tưởng, form hoặc báo cáo).\n3. **Bảng phụ bên phải (`300px` - `320px`):** Chứa bộ lọc không gian làm việc (Cá nhân / Doanh nghiệp), biểu đồ tiến độ tổng thể, lưới 2x2 chỉ số nhanh và lịch trình/thông báo nội bộ.\n\nTrên màn hình nhỏ hơn (`< 1024px`), bảng phụ bên phải xếp xuống dưới vùng trung tâm, lưới Kanban chuyển về 1 cột và thanh điều hướng trái thu gọn thành menu đóng mở. Hệ thống sử dụng bước cơ sở `4px` và `8px`.\n\n```yaml\nspacing:\n  gutter-xs: 4px\n  gutter-sm: 8px\n  gutter-md: 16px\n  gutter-lg: 24px\n  gutter-xl: 32px\n  section: 48px\n  page-margin: 24px\n```\n\n## Elevation & Depth\n\nHệ thống ưu tiên **phân tầng sắc độ (tonal layering)** kết hợp **đổ bóng khuếch tán nhẹ (ambient shadow)** mang sắc chàm:\n- Nền tổng thể dùng `surface` (`#F5F6FA`), các vùng chứa lớn dùng `surface-container-low` hoặc `surface-container-lowest` (`#FFFFFF`).\n- Thẻ Kanban và widget bên phải dùng nền trắng tinh khiết với bóng mờ rất nhẹ (`shadow-sm` / `0 6px 24px rgba(29, 14, 93, 0.04)`) thay vì viền đậm.\n- Chỉ thẻ đang được kéo hoặc chọn nổi bật (`drag-elevated`) mới có độ nghiêng nhẹ và bóng rõ hơn để tạo cảm giác tương tác trực tiếp.\n\n## Shapes\n\nNgôn ngữ hình khối mềm mại, thân thiện với các góc bo tròn lớn cho khung ứng dụng và thẻ nội dung, kết hợp bo tròn hoàn toàn (`full`) cho nút CTA chính, thanh tìm kiếm, avatar và nhãn phân loại.\n\n```yaml\nrounded:\n  sm: 6px\n  DEFAULT: 10px\n  md: 14px\n  lg: 20px\n  xl: 28px\n  full: 9999px\n```\n\n## Motion & Micro-interaction\n\nChuyển động nhanh, dứt khoát, tôn trọng `prefers-reduced-motion` và chỉ animate `transform`, `opacity`, `color`:\n- Phản hồi hover/click trên nút và thẻ diễn ra trong `120ms`.\n- Mở modal, drawer hoặc chuyển tab diễn ra trong `240ms` với đường cong giảm tốc mượt mà.\n\n```yaml\nmotion:\n  state-change:\n    duration: 120ms\n    delay: 0ms\n    timingFunction: ease-out\n  surface-enter:\n    duration: 240ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.2, 0, 0, 1)\n  surface-exit:\n    duration: 160ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.3, 0, 1, 1)\n```\n\n## Voice & Content Strategy\n\n- **Giọng văn:** Chuyên nghiệp, súc tích, hướng hành động. Tránh từ ngữ hoa mỹ rườm rà.\n- **Viết hoa:** Sentence case cho tiêu đề thẻ, nút bấm, nhãn cột và menu (ví dụ: *\"Đề xuất ý tưởng\"*, *\"Chờ duyệt doanh nghiệp\"*).\n- **Thuật ngữ nhất quán:**\n  - Dùng **\"Ý tưởng\"** (không dùng lẫn lộn với \"Dự án\" hay \"Ticket\").\n  - Phân khúc đối tượng: **\"Cá nhân\"** và **\"Doanh nghiệp\"**.\n  - Trạng thái Kanban: **\"Mới đề xuất\"**, **\"Đang xây dựng\"**, **\"Đã hoàn thiện\"** (hoặc **\"Chờ duyệt B2B\"** trong luồng doanh nghiệp).\n- **Nhãn nút:** Luôn bắt đầu bằng động từ chỉ kết quả (*\"Tạo ý tưởng\"*, *\"Gửi duyệt B2B\"*, *\"Xuất báo cáo\"*).\n- **Số liệu:** Luôn dùng `tabular-nums`, định dạng ngày `DD/MM/YYYY` hoặc thứ ngày tiếng Việt rõ ràng.\n\n## Components\n\nComponent implementations live as individual HTML sticker sheet files in\n`components/`. Each file contains the canonical, styled HTML components with\n`<!-- COMPONENT: name -->` comment markers. Read each file before use.\n\n- **Badge** → `@components/badge.html` — `badge-numeric`, `badge-dot`\n- **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`\n- **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`\n- **Input Field** → `@components/input-field.html` — `input-field-text`, `input-field-icon`\n- **Typography** → `@components/typography.html` — `typography-display`, `typography-body`, `typography-label`\n",
+  "components": [
+    {
+      "filePath": "components/badge.html",
+      "id": "badge",
+      "variants": [
+        {
+          "name": "Numeric",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: badge-numeric -->\n      <span\n        data-component-id=\"badge-numeric\"\n        data-component-type=\"badge\"\n        data-component-variant=\"numeric\"\n        role=\"status\"\n        class=\"inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-light-primary text-light-on-primary tabular-nums\"\n      >\n        <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm\">12</span>\n      </span>\n\n      <!-- COMPONENT: badge-status -->\n      <span\n        data-component-id=\"badge-status\"\n        data-component-type=\"badge\"\n        data-component-variant=\"status\"\n        role=\"status\"\n        class=\"inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-tag-violet text-on-tag-violet\"\n      >\n        <span data-design-text-token=\"label-md\" class=\"font-label text-label-md\">Cloud &amp; DevOps</span>\n      </span>\n    </div>"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: badge-dot -->\n      <span\n        data-component-id=\"badge-dot\"\n        data-component-type=\"badge\"\n        data-component-variant=\"dot\"\n        role=\"status\"\n        aria-label=\"Có cập nhật mới\"\n        class=\"inline-block w-2.5 h-2.5 rounded-full bg-success\"\n      >\n      </span>\n    </div>",
+          "name": "Dot"
+        }
+      ],
+      "category": "Feedback",
+      "name": "Badge"
+    },
+    {
+      "name": "Button",
+      "category": "Actions",
+      "variants": [
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"text-label-sm text-light-outline\">Default</span>\n        <!-- COMPONENT: button-primary -->\n        <button\n          data-component-id=\"button-primary\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer\"\n        >\n          <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Tạo ý tưởng</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"text-label-sm text-light-outline\">Secondary</span>\n        <!-- COMPONENT: button-secondary -->\n        <button\n          data-component-id=\"button-secondary\"\n          data-component-type=\"button\"\n          data-component-variant=\"secondary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change cursor-pointer\"\n        >\n          <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Lưu nháp</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"text-label-sm text-light-outline\">Disabled</span>\n        <!-- COMPONENT: button-primary-disabled -->\n        <button\n          data-component-id=\"button-primary-disabled\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          disabled\n          class=\"inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-highest text-light-outline cursor-not-allowed opacity-70\"\n        >\n          <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Đã gửi duyệt</span>\n        </button>\n      </div>\n    </div>",
+          "name": "Primary"
+        },
+        {
+          "name": "Icon",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: button-icon -->\n      <button\n        data-component-id=\"button-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"icon\"\n        type=\"button\"\n        aria-label=\"Thêm ý tưởng vào cột\"\n        class=\"inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container-high hover:text-light-on-surface transition-colors duration-state-change ease-state-change cursor-pointer\"\n      >\n        <span class=\"material-symbols-outlined text-title-md\">add</span>\n      </button>\n    </div>"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: button-with-icon -->\n      <button\n        data-component-id=\"button-with-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"with-icon\"\n        type=\"button\"\n        class=\"inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change cursor-pointer\"\n      >\n        <span class=\"material-symbols-outlined text-title-md\" aria-hidden=\"true\">add_circle</span>\n        <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Đề xuất ý tưởng</span>\n      </button>\n    </div>",
+          "name": "With Icon"
+        }
+      ],
+      "id": "button",
+      "filePath": "components/button.html"
+    },
+    {
+      "category": "Containment",
+      "name": "Card",
+      "id": "card",
+      "filePath": "components/card.html",
+      "variants": [
+        {
+          "name": "Elevated",
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-gutter-lg\">\n      <!-- COMPONENT: card-elevated -->\n      <article\n        data-component-id=\"card-elevated\"\n        data-component-type=\"card\"\n        data-component-variant=\"elevated\"\n        class=\"bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm hover:shadow-md transition-shadow duration-state-change ease-state-change flex flex-col gap-gutter-sm\"\n      >\n        <header class=\"flex items-center justify-between gap-gutter-sm\">\n          <span data-design-text-token=\"label-md\" class=\"font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-tag-blue text-on-tag-blue\">AI &amp; Data</span>\n          <button type=\"button\" aria-label=\"Tùy chọn ý tưởng\" class=\"text-light-outline hover:text-light-on-surface\">\n            <span class=\"material-symbols-outlined text-title-md\">more_horiz</span>\n          </button>\n        </header>\n        <div>\n          <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-light-on-surface mb-gutter-xs\">Ứng dụng GenAI cho khối Ngân hàng</h3>\n          <p data-design-text-token=\"body-md\" class=\"font-body text-body-md text-light-on-surface-variant\">Thiết kế đề cương 16 giờ thực hành Prompt &amp; RAG cho nhân sự nghiệp vụ.</p>\n        </div>\n        <div class=\"flex flex-col gap-gutter-xs pt-gutter-xs\">\n          <div class=\"flex items-center justify-between\">\n            <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm text-on-tag-amber bg-tag-amber px-gutter-sm py-gutter-xs rounded-full\">Doanh nghiệp</span>\n            <span data-design-text-token=\"label-md\" class=\"font-label text-label-md text-light-on-surface tabular-nums\">65%</span>\n          </div>\n          <div class=\"w-full h-1.5 rounded-full bg-light-surface-container-high overflow-hidden\">\n            <div class=\"h-full rounded-full bg-light-primary-container w-2/3\"></div>\n          </div>\n        </div>\n      </article>\n    </div>"
+        },
+        {
+          "name": "Action",
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-gutter-lg\">\n      <!-- COMPONENT: card-action -->\n      <article\n        data-component-id=\"card-action\"\n        data-component-type=\"card\"\n        data-component-variant=\"action\"\n        class=\"bg-light-surface-container-lowest rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md\"\n      >\n        <header class=\"flex items-start justify-between gap-gutter-sm\">\n          <div>\n            <h3 data-design-text-token=\"title-lg\" class=\"font-title text-title-lg text-light-on-surface\">Phê duyệt gói đào tạo B2B</h3>\n            <p data-design-text-token=\"body-sm\" class=\"font-body text-body-sm text-light-on-surface-variant\">Mã hồ sơ: IDEA-204 • Chờ hội đồng chuyên môn</p>\n          </div>\n          <span data-design-text-token=\"label-md\" class=\"font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-tag-amber text-on-tag-amber\">Chờ duyệt</span>\n        </header>\n        <div>\n          <p data-design-text-token=\"body-md\" class=\"font-body text-body-md text-light-on-surface-variant\">Chương trình Cloud Security nâng cao theo yêu cầu riêng của đối tác Fintech.</p>\n        </div>\n        <footer class=\"flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-surface-container-high\">\n          <button type=\"button\" class=\"px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md cursor-pointer\">\n            <span data-design-text-token=\"label-md\">Yêu cầu sửa</span>\n          </button>\n          <button type=\"button\" class=\"px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer\">\n            <span data-design-text-token=\"label-md\">Phê duyệt</span>\n          </button>\n        </footer>\n      </article>\n    </div>"
+        },
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-gutter-lg\">\n      <!-- COMPONENT: card-interactive -->\n      <a\n        href=\"#detail\"\n        data-component-id=\"card-interactive\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"block bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm hover:shadow-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change\"\n      >\n        <header class=\"mb-gutter-xs\">\n          <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-light-on-surface\">Lộ trình Fullstack Next.js</h3>\n          <p data-design-text-token=\"body-sm\" class=\"font-body text-body-sm text-light-on-surface-variant\">Phân khúc Cá nhân • 12 tuần</p>\n        </header>\n        <div>\n          <p data-design-text-token=\"body-md\" class=\"font-body text-body-md text-light-on-surface-variant\">Nhấp để xem toàn bộ đề cương, đánh giá và tiến độ biên soạn.</p>\n        </div>\n      </a>\n\n      <!-- COMPONENT: card-interactive-2 -->\n      <div\n        role=\"button\"\n        tabindex=\"0\"\n        data-component-id=\"card-interactive-2\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"bg-light-surface-container-low rounded-md p-gutter-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change cursor-pointer flex items-center justify-between gap-gutter-md\"\n      >\n        <header>\n          <p data-design-text-token=\"label-sm\" class=\"font-label text-label-sm text-light-on-surface-variant uppercase\">Đang chọn</p>\n          <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-light-on-surface\">Khối Doanh nghiệp (B2B)</h3>\n        </header>\n        <span class=\"w-10 h-10 rounded-full bg-accent-orange text-light-on-primary flex items-center justify-center\">\n          <span class=\"material-symbols-outlined text-title-lg\">domain</span>\n        </span>\n      </div>\n    </div>",
+          "name": "Interactive"
+        }
+      ]
+    },
+    {
+      "category": "Forms",
+      "id": "input-field",
+      "filePath": "components/input-field.html",
+      "variants": [
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-gutter-lg\">\n      <!-- COMPONENT: input-field-text -->\n      <label data-component-id=\"input-field-text\" data-component-type=\"input-field\" data-component-variant=\"text\" class=\"flex flex-col gap-gutter-xs w-full\">\n        <span data-design-text-token=\"label-md\" class=\"font-label text-label-md text-light-on-surface\">Tên chương trình đào tạo</span>\n        <input\n          type=\"text\"\n          placeholder=\"Ví dụ: Kiến trúc Microservices với Go\"\n          aria-describedby=\"input-field-text-1-hint\"\n          class=\"w-full px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-secondary-container focus:outline-none\"\n        >\n        <span id=\"input-field-text-1-hint\" data-design-text-token=\"body-sm\" class=\"font-body text-body-sm text-light-on-surface-variant\">Ngắn gọn, thể hiện rõ công nghệ cốt lõi và đối tượng học.</span>\n      </label>\n    </div>",
+          "name": "Text"
+        },
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-gutter-lg\">\n      <!-- COMPONENT: input-field-icon -->\n      <label data-component-id=\"input-field-icon\" data-component-type=\"input-field\" data-component-variant=\"with-icon\" class=\"flex flex-col gap-gutter-xs w-full\">\n        <span data-design-text-token=\"label-md\" class=\"font-label text-label-md text-light-on-surface\">Tìm kiếm ý tưởng</span>\n        <div class=\"relative flex items-center\">\n          <span aria-hidden=\"true\" class=\"absolute left-3 text-light-outline flex items-center\">\n            <span class=\"material-symbols-outlined text-title-md\">search</span>\n          </span>\n          <input\n            type=\"search\"\n            placeholder=\"Tìm theo tên khóa học, kỹ năng, doanh nghiệp...\"\n            class=\"w-full pl-10 pr-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-secondary-container focus:outline-none\"\n          >\n        </div>\n      </label>\n    </div>",
+          "name": "With Icon"
+        }
+      ],
+      "name": "Input Field"
+    },
+    {
+      "category": "Components",
+      "filePath": "components/typography.html",
+      "id": "typography",
+      "name": "Typography",
+      "variants": [
+        {
+          "name": "Display &amp; Headline",
+          "html": "<div class=\"flex flex-col gap-gutter-md\">\n      <!-- COMPONENT: typography-display -->\n      <h1\n        data-component-id=\"typography-display\"\n        data-component-type=\"typography\"\n        data-component-variant=\"display\"\n        data-design-text-token=\"display-lg\"\n        class=\"font-display text-display-lg text-light-on-surface tabular-nums\"\n      >Quản lý ý tưởng đào tạo CNTT</h1>\n\n      <!-- COMPONENT: typography-headline -->\n      <h2\n        data-component-id=\"typography-headline\"\n        data-component-type=\"typography\"\n        data-component-variant=\"headline\"\n        data-design-text-token=\"headline-lg\"\n        class=\"font-headline text-headline-lg text-light-on-surface\"\n      >Chương trình đào tạo Doanh nghiệp &amp; Cá nhân</h2>\n    </div>"
+        },
+        {
+          "name": "Body",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: typography-body -->\n      <p\n        data-component-id=\"typography-body\"\n        data-component-type=\"typography\"\n        data-component-variant=\"body\"\n        data-design-text-token=\"body-md\"\n        class=\"font-body text-body-md text-light-on-surface-variant max-w-prose\"\n      >Xây dựng lộ trình thực hành DevOps &amp; Kubernetes chuyên sâu dành cho đội ngũ kỹ sư doanh nghiệp quy mô 50+ nhân sự.</p>\n    </div>"
+        },
+        {
+          "name": "Label",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: typography-label -->\n      <span\n        data-component-id=\"typography-label\"\n        data-component-type=\"typography\"\n        data-component-variant=\"label\"\n        data-design-text-token=\"label-md\"\n        class=\"font-label text-label-md text-light-on-surface\"\n      >Phân khúc Doanh nghiệp</span>\n    </div>"
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "isGeneratingComponents": false,
+  "identity": {
+    "description": "EduFlow IT là nền tảng quản lý vòng đời ý tưởng chương trình đào tạo Công nghệ Thông tin, phục vụ đồng thời hai phân khúc: **Cá nhân (B2C)** và **Doanh nghiệp (B2B)** với luồng phê duyệt chuyên biệt cho các gói đào tạo doanh nghiệp.\n\nPhong cách thiết kế theo hướng **Corporate / Modern SaaS**:\n- **Nhân cách thương hiệu:** Tin cậy, mạch lạc, có cấu trúc rõ ràng nhưng vẫn trẻ trung và giàu năng lượng sáng tạo.\n- **Cảm xúc mang lại:** Sự tập trung và kiểm soát tiến độ tức thì thông qua cấu trúc cột Kanban, các thẻ nội dung thoáng đãng, thanh tiến độ trực quan và bảng tổng hợp chỉ số bên phải.\n- **Ngôn ngữ thị giác:** Thanh điều hướng dọc màu chàm đậm (`rail`) tạo điểm tựa vững chắc bên trái, đối lập với không gian làm việc nền trắng xám dịu (`surface`) và các thẻ trắng tinh khiết (`surface-container-lowest`).",
+    "name": "EduFlow IT Design System",
+    "statement": "Hệ thống thiết kế SaaS hiện đại dành cho nền tảng quản lý ý tưởng chương trình đào tạo CNTT cho Cá nhân và Doanh nghiệp, lấy cảm hứng từ bố cục Kanban tinh gọn với thanh điều hướng chàm đậm.",
+    "voice": "- **Giọng văn:** Chuyên nghiệp, súc tích, hướng hành động. Tránh từ ngữ hoa mỹ rườm rà.\n- **Viết hoa:** Sentence case cho tiêu đề thẻ, nút bấm, nhãn cột và menu (ví dụ: *\"Đề xuất ý tưởng\"*, *\"Chờ duyệt doanh nghiệp\"*).\n- **Thuật ngữ nhất quán:**\n  - Dùng **\"Ý tưởng\"** (không dùng lẫn lộn với \"Dự án\" hay \"Ticket\").\n  - Phân khúc đối tượng: **\"Cá nhân\"** và **\"Doanh nghiệp\"**.\n  - Trạng thái Kanban: **\"Mới đề xuất\"**, **\"Đang xây dựng\"**, **\"Đã hoàn thiện\"** (hoặc **\"Chờ duyệt B2B\"** trong luồng doanh nghiệp).\n- **Nhãn nút:** Luôn bắt đầu bằng động từ chỉ kết quả (*\"Tạo ý tưởng\"*, *\"Gửi duyệt B2B\"*, *\"Xuất báo cáo\"*).\n- **Số liệu:** Luôn dùng `tabular-nums`, định dạng ngày `DD/MM/YYYY` hoặc thứ ngày tiếng Việt rõ ràng."
+  }
+}
