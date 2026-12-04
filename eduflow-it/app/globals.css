@@ -1,0 +1,343 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * EduFlow IT design tokens (stitch/design-system/DESIGN.md).
+ * Light theme is the only one enabled for now; the dark palette is kept in
+ * `.dark` so it can be switched on later without touching components.
+ */
+:root {
+  /* Brand surfaces */
+  --rail: #1d0e5d;
+  --on-rail: #ffffff;
+  --rail-active: #5e2ce0;
+  --accent-orange: #ea580c;
+
+  /* Category tags */
+  --tag-blue: #ebf3fe;
+  --on-tag-blue: #1d4ed8;
+  --tag-amber: #fff3e6;
+  --on-tag-amber: #b45309;
+  --tag-violet: #f1ecfe;
+  --on-tag-violet: #5b21b6;
+  --tag-rose: #fcebf6;
+  --on-tag-rose: #be185d;
+  --tag-emerald: #ecfdf5;
+  --on-tag-emerald: #047857;
+
+  /* Status */
+  --success: #15803d;
+  --on-success: #ffffff;
+  --warning: #b45309;
+  --on-warning: #ffffff;
+
+  /* Material-style roles */
+  --md-primary: #4600c0;
+  --md-on-primary: #ffffff;
+  --primary-container: #5e2ce0;
+  --on-primary-container: #ffffff;
+  --md-secondary: #6352a0;
+  --secondary-container: #e7deff;
+  --on-secondary-container: #34226f;
+  --tertiary: #9a3412;
+  --tertiary-container: #ffede6;
+  --on-tertiary-container: #7c2e00;
+  --error: #ba1a1a;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --surface: #f5f6fa;
+  --surface-dim: #e4e2f0;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f8f7fc;
+  --surface-container: #f0eff8;
+  --surface-container-high: #e8e6f4;
+  --surface-container-highest: #dfdcee;
+  --on-surface: #1c1a24;
+  --surface-variant: #e6dff5;
+  --on-surface-variant: #494455;
+  --outline: #7a7487;
+  --outline-variant: #cac3d8;
+
+  /* shadcn/ui semantic variables, mapped onto the tokens above */
+  --background: var(--surface);
+  --foreground: var(--on-surface);
+  --card: var(--surface-container-lowest);
+  --card-foreground: var(--on-surface);
+  --popover: var(--surface-container-lowest);
+  --popover-foreground: var(--on-surface);
+  --primary: var(--md-primary);
+  --primary-foreground: var(--md-on-primary);
+  --secondary: var(--secondary-container);
+  --secondary-foreground: var(--on-secondary-container);
+  --muted: var(--surface-container);
+  --muted-foreground: var(--on-surface-variant);
+  --accent: var(--surface-container);
+  --accent-foreground: var(--on-surface);
+  --destructive: var(--error);
+  --border: var(--surface-container-high);
+  --input: var(--outline-variant);
+  --ring: var(--primary-container);
+  --chart-1: #5e2ce0;
+  --chart-2: #ea580c;
+  --chart-3: #1d4ed8;
+  --chart-4: #be185d;
+  --chart-5: #047857;
+  --radius: 10px;
+}
+
+.dark {
+  --md-primary: #ccbeff;
+  --md-on-primary: #350097;
+  --primary-container: #5e2ce0;
+  --on-primary-container: #ffffff;
+  --secondary-container: #4b3a87;
+  --on-secondary-container: #e7deff;
+  --tertiary: #ffb695;
+  --tertiary-container: #963a00;
+  --on-tertiary-container: #ffede6;
+  --error: #ffb4ab;
+  --error-container: #93000a;
+  --on-error-container: #ffdad6;
+  --surface: #14121c;
+  --surface-dim: #14121c;
+  --surface-container-lowest: #0f0d16;
+  --surface-container-low: #1c1a24;
+  --surface-container: #211e28;
+  --surface-container-high: #2b2833;
+  --surface-container-highest: #36333e;
+  --on-surface: #e6e0ee;
+  --surface-variant: #494455;
+  --on-surface-variant: #cac3d8;
+  --outline: #948ea1;
+  --outline-variant: #494455;
+}
+
+@theme inline {
+  /* shadcn */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* EduFlow design tokens */
+  --color-rail: var(--rail);
+  --color-on-rail: var(--on-rail);
+  --color-rail-active: var(--rail-active);
+  --color-accent-orange: var(--accent-orange);
+  --color-tag-blue: var(--tag-blue);
+  --color-on-tag-blue: var(--on-tag-blue);
+  --color-tag-amber: var(--tag-amber);
+  --color-on-tag-amber: var(--on-tag-amber);
+  --color-tag-violet: var(--tag-violet);
+  --color-on-tag-violet: var(--on-tag-violet);
+  --color-tag-rose: var(--tag-rose);
+  --color-on-tag-rose: var(--on-tag-rose);
+  --color-tag-emerald: var(--tag-emerald);
+  --color-on-tag-emerald: var(--on-tag-emerald);
+  --color-success: var(--success);
+  --color-on-success: var(--on-success);
+  --color-warning: var(--warning);
+  --color-on-warning: var(--on-warning);
+  --color-on-primary: var(--md-on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-tertiary: var(--tertiary);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-on-tertiary-container: var(--on-tertiary-container);
+  --color-error: var(--error);
+  --color-error-container: var(--error-container);
+  --color-on-error-container: var(--on-error-container);
+  --color-surface: var(--surface);
+  --color-surface-dim: var(--surface-dim);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-on-surface: var(--on-surface);
+  --color-surface-variant: var(--surface-variant);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  /* Typography: Mulish headlines, Be Vietnam Pro body, Spline Sans Mono codes */
+  --font-sans: var(--font-bevn), system-ui, sans-serif;
+  --font-headline: var(--font-mulish), var(--font-bevn), sans-serif;
+  --font-heading: var(--font-mulish), var(--font-bevn), sans-serif;
+  --font-display: var(--font-mulish), var(--font-bevn), sans-serif;
+  --font-title: var(--font-bevn), sans-serif;
+  --font-label: var(--font-bevn), sans-serif;
+  --font-mono: var(--font-spline), ui-monospace, monospace;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 800;
+  --text-headline-lg: 26px;
+  --text-headline-lg--line-height: 34px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-headline-md--font-weight: 700;
+  --text-headline-sm: 16px;
+  --text-headline-sm--line-height: 24px;
+  --text-headline-sm--font-weight: 700;
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--font-weight: 600;
+  --text-title-md: 15px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--font-weight: 600;
+  --text-title-sm: 13px;
+  --text-title-sm--line-height: 18px;
+  --text-title-sm--letter-spacing: 0.1px;
+  --text-title-sm--font-weight: 600;
+  --text-body-lg: 15px;
+  --text-body-lg--line-height: 22px;
+  --text-body-md: 13px;
+  --text-body-md--line-height: 20px;
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 600;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 600;
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--font-weight: 500;
+
+  /* Shapes: sm 6 · base 10 · md 14 · lg 20 · xl 28 */
+  --radius-sm: 6px;
+  --radius-base: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-2xl: 28px;
+  --radius-3xl: 32px;
+  --radius-4xl: 9999px;
+
+  /* Spacing aliases from DESIGN.md */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page: 24px;
+
+  /* Elevation: tonal layering + indigo ambient shadow */
+  --shadow-sm: 0 6px 24px rgb(29 14 93 / 0.04), 0 1px 2px rgb(29 14 93 / 0.04);
+  --shadow-md: 0 10px 32px rgb(29 14 93 / 0.08), 0 2px 4px rgb(29 14 93 / 0.04);
+  --shadow-drag: 0 18px 40px rgb(29 14 93 / 0.18);
+
+  /* Motion */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@utility duration-state-change {
+  transition-duration: 120ms;
+}
+@utility duration-surface-enter {
+  transition-duration: 240ms;
+}
+@utility duration-surface-exit {
+  transition-duration: 160ms;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Material Symbols (loaded in app/layout.tsx) */
+.material-symbols-rounded {
+  font-family: "Material Symbols Rounded";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 1.25em;
+  line-height: 1;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  user-select: none;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  -webkit-font-smoothing: antialiased;
+}
+.material-symbols-rounded[data-filled="true"] {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
